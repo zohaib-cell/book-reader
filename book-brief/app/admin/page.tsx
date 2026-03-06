@@ -1,9 +1,6 @@
 "use client";
-// ============================================================
-// BookBrief — Admin Dashboard
-// ============================================================
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, Suspense } from "react";
 import { useAuth } from "@/app/context/AuthContext";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Book, BookCategory } from "@/shared/types";
@@ -11,7 +8,8 @@ import AdminBookForm from "@/app/components/AdminBookForm";
 
 export const dynamic = "force-dynamic";
 
-export default function AdminPage() {
+// ✅ We moved useSearchParams into its own separate component
+function AdminPageContent() {
     const { user, isAuthenticated, isInitialized } = useAuth();
     const router = useRouter();
     const searchParams = useSearchParams();
@@ -22,7 +20,6 @@ export default function AdminPage() {
     const [editingBook, setEditingBook] = useState<Book | null>(null);
     const [showForm, setShowForm] = useState(false);
 
-    // Protection: Only admins can access this page
     useEffect(() => {
         if (!isInitialized) return;
         if (isAuthenticated && user?.role === "admin") {
@@ -30,7 +27,6 @@ export default function AdminPage() {
         }
     }, [isAuthenticated, user, isInitialized]);
 
-    // Handle initial edit param
     useEffect(() => {
         if (editId && books.length > 0) {
             const bookToEdit = books.find(b => b.id === editId);
@@ -67,7 +63,7 @@ export default function AdminPage() {
     const handleFormClose = () => {
         setShowForm(false);
         setEditingBook(null);
-        fetchBooks(); // Refresh list
+        fetchBooks();
     };
 
     if (!isInitialized) return null;
@@ -156,5 +152,14 @@ export default function AdminPage() {
                 </div>
             )}
         </div>
+    );
+}
+
+// ✅ Main export wraps everything in Suspense
+export default function AdminPage() {
+    return (
+        <Suspense fallback={<div style={{ padding: 80, textAlign: "center" }}>Loading...</div>}>
+            <AdminPageContent />
+        </Suspense>
     );
 }
