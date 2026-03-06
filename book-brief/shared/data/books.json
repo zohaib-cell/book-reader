@@ -1,0 +1,620 @@
+[
+    {
+        "id": "book-001",
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1655988385i/40121378.jpg",
+        "summary": "Atomic Habits reveals that remarkable results come not from radical changes but from tiny, consistent improvements. James Clear argues that a 1% improvement every day leads to a 37x better outcome over a year. The book introduces the Four Laws of Behavior Change: make it obvious, make it attractive, make it easy, and make it satisfying. Clear emphasizes that identity-based habits — where you focus on who you want to become rather than what you want to achieve — are far more sustainable. The book provides a practical system for building good habits and breaking bad ones, using real-world examples from sports, business, and science. Key concepts include habit stacking, environment design, the two-minute rule, and the importance of immediate rewards for long-term behavior change.",
+        "shortSummary": "Tiny changes, remarkable results. A proven system for building good habits and breaking bad ones through the power of 1% daily improvements.",
+        "category": "Self-Help",
+        "tags": [
+            "habits",
+            "productivity",
+            "behavior change",
+            "self-improvement"
+        ],
+        "readingTime": 12,
+        "pages": 320,
+        "publishedYear": 2018,
+        "trending": true,
+        "featured": true,
+        "rating": 4.8,
+        "reviewCount": 94231,
+        "keyTakeaways": [
+            "1% better every day leads to 37x improvement in a year",
+            "Focus on systems, not goals",
+            "Identity-based habits are the most durable",
+            "The Four Laws: Obvious, Attractive, Easy, Satisfying",
+            "Environment design trumps willpower"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-002",
+        "title": "Thinking, Fast and Slow",
+        "author": "Daniel Kahneman",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1317793965i/11468377.jpg",
+        "summary": "Nobel laureate Daniel Kahneman explores the two systems that drive the way we think. System 1 is fast, intuitive, and emotional. System 2 is slower, deliberative, and logical. Kahneman reveals the cognitive biases and heuristics that shape our judgment and decision-making, often leading us astray. He examines why we make irrational decisions, overestimate our abilities, and fall prey to the planning fallacy, anchoring, availability bias, and loss aversion. The book challenges the assumption that humans are rational economic agents, showing instead that we are driven by cognitive shortcuts that evolved for survival but often fail us in modern life. Through decades of research with Amos Tversky, Kahneman illuminates how our minds work and how we can make better decisions.",
+        "shortSummary": "Explore the two systems of thought — fast intuition vs. slow reasoning — and how cognitive biases shape every decision we make.",
+        "category": "Psychology",
+        "tags": [
+            "psychology",
+            "decision making",
+            "cognitive bias",
+            "behavioral economics"
+        ],
+        "readingTime": 18,
+        "pages": 499,
+        "publishedYear": 2011,
+        "trending": true,
+        "featured": true,
+        "rating": 4.6,
+        "reviewCount": 78542,
+        "keyTakeaways": [
+            "Two thinking systems: fast intuition and slow deliberation",
+            "Cognitive biases distort our perception of reality",
+            "Loss aversion affects decision-making more than gains",
+            "The planning fallacy causes chronic underestimation",
+            "Anchoring influences every numerical judgment"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-003",
+        "title": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1599750481i/41881472.jpg",
+        "summary": "Morgan Housel presents 19 short stories exploring the strange ways people think about money. The book argues that financial success has less to do with intelligence and more to do with behavior. Housel shows that how you behave with money is more important than what you know about it. He explores concepts like the role of luck and risk, the importance of saving even when you have no immediate goal, the value of compounding over long time horizons, and why being reasonable is better than being rational when it comes to personal finance. The book is filled with fascinating historical anecdotes and psychological insights that reveal the emotional and behavioral drivers behind financial decisions, making it both educational and deeply human.",
+        "shortSummary": "Timeless lessons on wealth, greed, and happiness. Financial success is more about behavior than knowledge.",
+        "category": "Finance",
+        "tags": [
+            "money",
+            "investing",
+            "behavior",
+            "wealth",
+            "personal finance"
+        ],
+        "readingTime": 10,
+        "pages": 256,
+        "publishedYear": 2020,
+        "trending": true,
+        "featured": false,
+        "rating": 4.7,
+        "reviewCount": 65421,
+        "keyTakeaways": [
+            "Behavior matters more than intelligence in finance",
+            "Compounding requires patience and time in the market",
+            "Saving without a specific goal builds freedom",
+            "Luck and risk are more powerful than skill alone",
+            "Enough is more important than more"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-004",
+        "title": "Deep Work",
+        "author": "Cal Newport",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1447957962i/25744928.jpg",
+        "summary": "Cal Newport argues that the ability to focus without distraction on a cognitively demanding task — what he calls deep work — is becoming increasingly rare and increasingly valuable in our economy. The book chronicles the habits of famous deep workers throughout history, from philosopher Carl Jung to author J.K. Rowling, and presents a compelling case that cultivating a deep work ethic will produce massive value and rare skills. Newport offers four philosophies for deep work: monastic, bimodal, rhythmic, and journalistic. He also provides practical strategies for eliminating shallow work, embracing boredom, quitting social media strategically, and draining the shallows to create more space for meaningful, focused work.",
+        "shortSummary": "The superpower of the 21st century: the ability to focus deeply without distraction on cognitively demanding tasks.",
+        "category": "Business",
+        "tags": [
+            "focus",
+            "productivity",
+            "career",
+            "distraction",
+            "deep work"
+        ],
+        "readingTime": 13,
+        "pages": 304,
+        "publishedYear": 2016,
+        "trending": false,
+        "featured": true,
+        "rating": 4.5,
+        "reviewCount": 52318,
+        "keyTakeaways": [
+            "Deep work produces rare and valuable outputs",
+            "Schedule deep work blocks with ruthless consistency",
+            "Embrace boredom to train sustained attention",
+            "Shallow work fills time but rarely creates value",
+            "Social media fragments your ability to focus"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-005",
+        "title": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1420585954i/23692271.jpg",
+        "summary": "Yuval Noah Harari takes us on a sweeping journey through 70,000 years of human history. He argues that what made Homo sapiens unique was the Cognitive Revolution around 70,000 years ago, which allowed humans to believe in shared myths — from religion to money to nations. These imagined realities enabled large-scale cooperation that no other species could achieve. The book walks through the Agricultural Revolution, the unification of humankind, the Scientific Revolution, and the rise of capitalism, covering how human societies have organized themselves and at what cost. Harari poses provocative questions about whether progress has actually made us happier and what the future of our species might look like.",
+        "shortSummary": "A grand, provocative narrative of how Homo sapiens came to dominate the world through shared myths, language, and collective imagination.",
+        "category": "History",
+        "tags": [
+            "history",
+            "evolution",
+            "anthropology",
+            "civilization",
+            "humanity"
+        ],
+        "readingTime": 20,
+        "pages": 443,
+        "publishedYear": 2011,
+        "trending": true,
+        "featured": false,
+        "rating": 4.4,
+        "reviewCount": 89743,
+        "keyTakeaways": [
+            "Homo sapiens spread through shared fictional beliefs",
+            "The Cognitive Revolution enabled language and myth-making",
+            "Money, religion, and nations are imagined realities",
+            "Agriculture improved food supply but made most humans less happy",
+            "Science and capitalism are deeply intertwined"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-006",
+        "title": "The Lean Startup",
+        "author": "Eric Ries",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1333576876i/10127019.jpg",
+        "summary": "Eric Ries introduces a methodology for developing businesses and products that aims to shorten product development cycles and rapidly discover whether business models are viable. The core of the Lean Startup is the Build-Measure-Learn feedback loop, which drives validated learning over large batch development. Ries introduces the concept of the Minimum Viable Product (MVP) — the smallest experiment that allows you to begin learning. He also explains how to use innovation accounting to measure progress, when to pivot vs. persevere, and how to scale organizations that embrace continuous experimentation. The book draws on Ries's own experience and case studies from diverse companies.",
+        "shortSummary": "Build, Measure, Learn. A revolutionary method for creating businesses in an age of extreme uncertainty.",
+        "category": "Business",
+        "tags": [
+            "startup",
+            "entrepreneurship",
+            "MVP",
+            "innovation",
+            "agile"
+        ],
+        "readingTime": 14,
+        "pages": 336,
+        "publishedYear": 2011,
+        "trending": false,
+        "featured": false,
+        "rating": 4.3,
+        "reviewCount": 45621,
+        "keyTakeaways": [
+            "The MVP is about learning, not shipping",
+            "Build-Measure-Learn loops drive innovation",
+            "Validated learning beats intuition",
+            "Pivoting is a structured course correction, not failure",
+            "Innovation accounting tracks real progress"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-007",
+        "title": "Man's Search for Meaning",
+        "author": "Viktor E. Frankl",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1535419394i/4069.jpg",
+        "summary": "Viktor Frankl's memoir chronicles his experiences in Nazi concentration camps, including Auschwitz, and describes his psychotherapeutic method — logotherapy — which he developed both before and during his imprisonment. Frankl argues that the primary human drive is not pleasure (Freud) nor power (Adler), but the search for meaning in life. He describes how prisoners who found meaning — even in suffering — survived while others gave up. Frankl concludes that we can endure almost any how if we have a why. The book is both a harrowing account of survival and a timeless philosophical meditation on finding purpose in the face of suffering.",
+        "shortSummary": "A Holocaust survivor's profound meditation on finding purpose and meaning even in the most extreme suffering.",
+        "category": "Philosophy",
+        "tags": [
+            "meaning",
+            "purpose",
+            "resilience",
+            "philosophy",
+            "memoir"
+        ],
+        "readingTime": 9,
+        "pages": 200,
+        "publishedYear": 1946,
+        "trending": false,
+        "featured": true,
+        "rating": 4.7,
+        "reviewCount": 71234,
+        "keyTakeaways": [
+            "Meaning is the primary human motivation, not pleasure",
+            "You can choose your attitude in any situation",
+            "Suffering can be endured when it has meaning",
+            "Logotherapy helps people find their unique purpose",
+            "He who has a why can bear almost any how"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-008",
+        "title": "Zero to One",
+        "author": "Peter Thiel",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1414347376i/18050143.jpg",
+        "summary": "Peter Thiel argues that true innovation means going from zero to one — creating something genuinely new — rather than from one to n — copying what works. He challenges entrepreneurs to ask the most important question: what valuable company is nobody building? Thiel argues that monopolies drive innovation, not competition, and that the best businesses build secrets — things they know that nobody else does. The book covers the importance of founding teams, the dangers of copying competitors, the value of proprietary technology, and how to think about the future. Thiel draws from his experiences at PayPal and as an early investor in Facebook.",
+        "shortSummary": "How to build the future by doing something truly new. Monopolies, secrets, and the power of original thinking in startups.",
+        "category": "Business",
+        "tags": [
+            "startups",
+            "innovation",
+            "monopoly",
+            "entrepreneurship",
+            "technology"
+        ],
+        "readingTime": 11,
+        "pages": 224,
+        "publishedYear": 2014,
+        "trending": false,
+        "featured": false,
+        "rating": 4.2,
+        "reviewCount": 38421,
+        "keyTakeaways": [
+            "Go from zero to one, not one to n",
+            "Monopolies are better for innovation than competition",
+            "Every great business is built on a secret",
+            "The founding team's dynamics determine everything",
+            "Technology must be 10x better to displace incumbents"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-009",
+        "title": "The Power of Now",
+        "author": "Eckhart Tolle",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1386925535i/6708.jpg",
+        "summary": "Eckhart Tolle presents a guide to spiritual enlightenment centered on the present moment. He argues that the human mind is conditioned to be constantly in the past (guilt, regret) or the future (anxiety, worry), and that the root of suffering is our identification with our compulsive thinking. True liberation comes from observing the mind rather than being identified with it, and from inhabiting the Now fully. Tolle introduces concepts like the pain body — an accumulation of negative emotional energy — and the importance of presence as a doorway to inner peace. The book draws from various spiritual traditions and Tolle's own awakening experience.",
+        "shortSummary": "A spiritual guide to escaping mental noise and finding profound peace by fully inhabiting the present moment.",
+        "category": "Philosophy",
+        "tags": [
+            "mindfulness",
+            "spirituality",
+            "presence",
+            "consciousness",
+            "peace"
+        ],
+        "readingTime": 11,
+        "pages": 236,
+        "publishedYear": 1997,
+        "trending": false,
+        "featured": false,
+        "rating": 4.3,
+        "reviewCount": 54821,
+        "keyTakeaways": [
+            "The present moment is the only place where life exists",
+            "Suffering comes from identification with the thinking mind",
+            "Observe your thoughts without being controlled by them",
+            "The pain body feeds on emotional negativity",
+            "Presence is the key to inner peace"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-010",
+        "title": "Educated",
+        "author": "Tara Westover",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1506026635i/35133922.jpg",
+        "summary": "Tara Westover's memoir describes her extraordinary journey from growing up in a survivalist, isolated family in Idaho — never attending school — to earning a PhD from Cambridge University. She had no birth certificate for years, was never vaccinated, and worked in her father's junkyard alongside dangerous machinery. Through sheer determination and self-teaching, she gained entry to Brigham Young University, where she was first exposed to formal education. The book is a profound meditation on the power of education, the complexity of family loyalty, and the construction of the self when reality and memory diverge. It raises deep questions about what it means to know something, and how we define truth.",
+        "shortSummary": "An extraordinary memoir of a woman who, kept out of school, educates herself out of survivalist isolation into Cambridge.",
+        "category": "Biography",
+        "tags": [
+            "memoir",
+            "education",
+            "family",
+            "resilience",
+            "self-discovery"
+        ],
+        "readingTime": 16,
+        "pages": 352,
+        "publishedYear": 2018,
+        "trending": false,
+        "featured": true,
+        "rating": 4.7,
+        "reviewCount": 62143,
+        "keyTakeaways": [
+            "Education can be the ultimate act of rebellion and liberation",
+            "Family loyalty can both protect and trap us",
+            "Memory and truth are subjective and contested",
+            "Self-creation requires separation from inherited identity",
+            "Learning has no prerequisites except the will to begin"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-011",
+        "title": "The Subtle Art of Not Giving a F*ck",
+        "author": "Mark Manson",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1465761302i/28257707.jpg",
+        "summary": "Mark Manson offers a counterintuitive approach to living a good life by limiting what you care about to only what truly matters. He argues against the constant pursuit of positivity and instead advocates embracing our limitations, faults, and uncertainties. The book proposes that suffering is inevitable and that the key is choosing what you suffer for. Manson introduces the idea that we all have a limited number of f*cks to give, and the art of a good life lies in giving them to the right things. He tackles values, responsibility, mortality, and failure through raw, humorous storytelling that makes uncomfortable truths accessible.",
+        "shortSummary": "A counterintuitive approach to living better by caring about fewer things — and caring about the right things deeply.",
+        "category": "Self-Help",
+        "tags": [
+            "mindset",
+            "values",
+            "responsibility",
+            "priorities",
+            "happiness"
+        ],
+        "readingTime": 8,
+        "pages": 224,
+        "publishedYear": 2016,
+        "trending": true,
+        "featured": false,
+        "rating": 4.1,
+        "reviewCount": 87654,
+        "keyTakeaways": [
+            "You have limited emotional bandwidth — spend it wisely",
+            "Negative emotions are useful when they signal real problems",
+            "Choose your suffering intentionally",
+            "Responsibility is the foundation of a meaningful life",
+            "Growth requires accepting discomfort"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-012",
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1333578746i/3869.jpg",
+        "summary": "Stephen Hawking explores the nature of space and time, the big bang, black holes, and the fundamental structure of the universe in language accessible to non-scientists. He covers the history of cosmological thought from Aristotle and Newton to Einstein's relativity and quantum mechanics. Hawking discusses time's arrow, the creation of the universe, and the possibility of a grand unified theory that would allow us to know the mind of God. Despite profound physical disability, Hawking's wit and clarity shine throughout, making one of the most complex subjects in all of science approachable to curious laypeople.",
+        "shortSummary": "Stephen Hawking makes the cosmos accessible — from black holes to the Big Bang — in one of science's most celebrated books.",
+        "category": "Science",
+        "tags": [
+            "physics",
+            "cosmos",
+            "time",
+            "black holes",
+            "universe"
+        ],
+        "readingTime": 14,
+        "pages": 212,
+        "publishedYear": 1988,
+        "trending": false,
+        "featured": false,
+        "rating": 4.4,
+        "reviewCount": 61234,
+        "keyTakeaways": [
+            "The universe began with the Big Bang 13.8 billion years ago",
+            "Black holes emit Hawking radiation and eventually evaporate",
+            "Space and time are not fixed but relative",
+            "Quantum mechanics and general relativity are both incomplete",
+            "A unified theory of everything may exist"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-013",
+        "title": "The 7 Habits of Highly Effective People",
+        "author": "Stephen R. Covey",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1421842tabula11/36072.jpg",
+        "summary": "Stephen Covey presents a holistic, integrated approach to personal and professional effectiveness. The seven habits move from dependence to independence (private victory) and then from independence to interdependence (public victory). The habits are: Be Proactive, Begin with the End in Mind, Put First Things First, Think Win-Win, Seek First to Understand Then to Be Understood, Synergize, and Sharpen the Saw. Covey grounds his framework in the Character Ethic — lasting success comes from values and character, not personality tricks. The book has sold over 40 million copies and transformed how millions of people think about time, leadership, and relationships.",
+        "shortSummary": "A principle-centered approach to personal and professional effectiveness built on character, values, and long-term thinking.",
+        "category": "Self-Help",
+        "tags": [
+            "habits",
+            "effectiveness",
+            "leadership",
+            "character",
+            "productivity"
+        ],
+        "readingTime": 15,
+        "pages": 432,
+        "publishedYear": 1989,
+        "trending": false,
+        "featured": false,
+        "rating": 4.4,
+        "reviewCount": 48932,
+        "keyTakeaways": [
+            "Be proactive — you choose your response to every stimulus",
+            "Begin with the end in mind by defining your mission",
+            "Put first things first by prioritizing important non-urgent tasks",
+            "Think win-win in all relationships",
+            "Renewal of body, mind, heart, and spirit is the seventh habit"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-014",
+        "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
+        "author": "Héctor García & Francesc Miralles",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1480561286i/39995046.jpg",
+        "summary": "The authors explore the Japanese concept of ikigai — a reason for being — that lies at the intersection of what you love, what you're good at, what the world needs, and what you can be paid for. They spent time with the residents of Okinawa, one of the world's longest-living communities, to understand the secrets behind their longevity and happiness. The book blends philosophy, Japanese wisdom, and psychology to offer practical guidance on finding your purpose, maintaining flow states, cultivating community, eating mindfully, and staying active throughout life. A gentle, inspiring guide to designing a life of meaning.",
+        "shortSummary": "The Japanese concept at the intersection of passion, mission, vocation, and profession — the secret to a long and joyful life.",
+        "category": "Philosophy",
+        "tags": [
+            "purpose",
+            "longevity",
+            "happiness",
+            "Japanese wisdom",
+            "meaning"
+        ],
+        "readingTime": 8,
+        "pages": 208,
+        "publishedYear": 2016,
+        "trending": true,
+        "featured": false,
+        "rating": 4.2,
+        "reviewCount": 41235,
+        "keyTakeaways": [
+            "Ikigai is where passion, mission, vocation, and profession intersect",
+            "Having a reason to get up in the morning extends life",
+            "Flow states are daily practice, not rare experiences",
+            "Community and belonging are essential to longevity",
+            "Small joys, hara hachi bu, and movement matter deeply"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-015",
+        "title": "Steve Jobs",
+        "author": "Walter Isaacson",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1511288482i/11084145.jpg",
+        "summary": "Walter Isaacson's biography of Steve Jobs is based on more than forty interviews with Jobs himself and interviews with more than one hundred family members, friends, adversaries, competitors, and colleagues. It chronicles Jobs's rise from a counterculture kid in Silicon Valley to the design-obsessed visionary who co-founded Apple, transformed six industries, and built the world's most valuable company. The book explores Jobs's complicated personality: his reality distortion field, his perfectionism, his cruelty, and his genius. It examines his creative process, his love of the intersection between arts and technology, and his belief that the best products emerge when design and engineering are inseparable.",
+        "shortSummary": "The definitive biography of the man who thought differently — and built Apple, Pixar, and the modern technology world.",
+        "category": "Biography",
+        "tags": [
+            "biography",
+            "Apple",
+            "innovation",
+            "design",
+            "leadership"
+        ],
+        "readingTime": 25,
+        "pages": 656,
+        "publishedYear": 2011,
+        "trending": false,
+        "featured": false,
+        "rating": 4.5,
+        "reviewCount": 73421,
+        "keyTakeaways": [
+            "Great design requires loving the details nobody else sees",
+            "The intersection of humanities and technology drives revolutionary products",
+            "Simplicity is the ultimate sophistication",
+            "Reality distortion fields can make impossible things happen",
+            "Said no to 1,000 things so Apple could say yes to one"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-016",
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1654371463i/18144590.jpg",
+        "summary": "Paulo Coelho's philosophical novel follows Santiago, an Andalusian shepherd boy, on a journey to find treasure near the Egyptian pyramids. What begins as a physical journey becomes a profound metaphysical one about following your Personal Legend — your deepest dream. Along the way, Santiago encounters an old king, a crystal merchant, an Englishman, and Fatima, each representing different human responses to the call of one's destiny. The novel is rich with symbols, mysticism, and allegorical wisdom about the Soul of the World, omens, and the language of the universe. Coelho's central message: when you want something, all the universe conspires to help you achieve it.",
+        "shortSummary": "A universally beloved fable about following your dreams and listening to your heart across the deserts of life.",
+        "category": "Fiction",
+        "tags": [
+            "fiction",
+            "philosophy",
+            "journey",
+            "destiny",
+            "fable"
+        ],
+        "readingTime": 6,
+        "pages": 208,
+        "publishedYear": 1988,
+        "trending": false,
+        "featured": true,
+        "rating": 4.3,
+        "reviewCount": 98432,
+        "keyTakeaways": [
+            "Pursue your Personal Legend — your deepest dream",
+            "The universe conspires to help those who follow their heart",
+            "Every obstacle is an opportunity to learn",
+            "The treasure you seek is often closer than you think",
+            "Listen to omens and the language of the universe"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-017",
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1436202607i/3735293.jpg",
+        "summary": "Robert C. Martin presents a handbook of agile software craftsmanship focused on writing code that is clean, readable, and maintainable. The book covers naming conventions, functions, comments, formatting, error handling, unit tests, classes, and systems. Martin argues that the true cost of software is its maintenance, and that clean code — code that can be read and enhanced by any developer — is not a luxury but a professional responsibility. Through extensive code examples and case studies, he shows the difference between code that merely works and code that tells a clear story. The book includes refactoring sessions that demonstrate how to transform messy code into clean code step by step.",
+        "shortSummary": "Master the art of writing code that is clean, readable, and maintainable — a foundational guide for every serious developer.",
+        "category": "Technology",
+        "tags": [
+            "programming",
+            "software engineering",
+            "best practices",
+            "refactoring",
+            "craftsmanship"
+        ],
+        "readingTime": 18,
+        "pages": 431,
+        "publishedYear": 2008,
+        "trending": false,
+        "featured": false,
+        "rating": 4.3,
+        "reviewCount": 41234,
+        "keyTakeaways": [
+            "Code is read far more often than it is written",
+            "Meaningful names are the most important element of clean code",
+            "Functions should do one thing and do it well",
+            "Comments often indicate failure to express intent in code",
+            "Tests are as important as production code"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-018",
+        "title": "Outliers",
+        "author": "Malcolm Gladwell",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1344266315i/3228917.jpg",
+        "summary": "Malcolm Gladwell investigates why some people achieve extraordinary success. He challenges the myth of the self-made genius, arguing that success is a product of cultural legacy, timing, opportunity, and deliberate practice — not just innate talent. He introduces the 10,000-Hour Rule, the concept that expertise in any complex skill requires roughly 10,000 hours of deliberate practice. He also explores how birth dates, cultural attitudes toward authority, and access to opportunity shape who becomes successful. Through the stories of The Beatles, Bill Gates, Canadian hockey players, and Korean Air pilots, Gladwell shows that success is collective and contextual, not purely individual.",
+        "shortSummary": "Success isn't just about talent. It's about timing, culture, opportunity, and 10,000 hours of deliberate practice.",
+        "category": "Psychology",
+        "tags": [
+            "success",
+            "talent",
+            "opportunity",
+            "culture",
+            "practice"
+        ],
+        "readingTime": 11,
+        "pages": 309,
+        "publishedYear": 2008,
+        "trending": false,
+        "featured": false,
+        "rating": 4.2,
+        "reviewCount": 57832,
+        "keyTakeaways": [
+            "Success requires 10,000 hours of deliberate practice",
+            "Timing and opportunity matter as much as talent",
+            "Cultural background shapes behavior and achievement",
+            "Birth dates in certain systems create compounding advantages",
+            "Genius is contextual, not purely individual"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-019",
+        "title": "Start With Why",
+        "author": "Simon Sinek",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1360936414i/7108725.jpg",
+        "summary": "Simon Sinek introduces the Golden Circle — Why, How, What — and argues that inspiring leaders and organizations start from the inside out. Most companies know what they do and how they do it, but very few know why — and that why is not profit, but purpose. Sinek uses examples from Apple, Martin Luther King Jr., and the Wright Brothers to illustrate how communicating from Why creates loyal customers, inspired employees, and lasting movements. The limbic brain, responsible for feelings and decisions, responds to Why. The neocortex handles What. Inspiring communication bypasses the neocortex and speaks directly to the emotional center of decision-making.",
+        "shortSummary": "Great leaders and companies start with Why — inspiring action through purpose, not products or features.",
+        "category": "Business",
+        "tags": [
+            "leadership",
+            "purpose",
+            "inspiration",
+            "marketing",
+            "vision"
+        ],
+        "readingTime": 10,
+        "pages": 256,
+        "publishedYear": 2009,
+        "trending": true,
+        "featured": false,
+        "rating": 4.2,
+        "reviewCount": 63421,
+        "keyTakeaways": [
+            "Start with Why before How or What",
+            "People don't buy what you do — they buy why you do it",
+            "The Golden Circle speaks to the emotional, decision-making brain",
+            "Purpose creates loyalty that features never can",
+            "Inspired employees serve customers better than incentivized ones"
+        ],
+        "audioAvailable": false
+    },
+    {
+        "id": "book-020",
+        "title": "The 4-Hour Workweek",
+        "author": "Timothy Ferriss",
+        "coverImage": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1310230731i/368593.jpg",
+        "summary": "Timothy Ferriss challenges the conventional notion of work and retirement, arguing that the goal is not to work hard for 40 years to enjoy freedom later, but to design a life with freedom now. He introduces the DEAL framework: Definition (redefining what you want and fear), Elimination (cutting low-value work with an 80/20 analysis), Automation (outsourcing and automating income streams), and Liberation (escaping the office). Ferriss covers topics like location independence, virtual assistants, mini-retirements, selective ignorance, and lifestyle design. The book is controversial but packed with practical tactics that have inspired millions to rethink how they earn and live.",
+        "shortSummary": "Escape the 9-5, live anywhere, and join the new rich — a radical blueprint for designing life on your own terms.",
+        "category": "Self-Help",
+        "tags": [
+            "lifestyle design",
+            "productivity",
+            "automation",
+            "freedom",
+            "entrepreneurship"
+        ],
+        "readingTime": 13,
+        "pages": 308,
+        "publishedYear": 2007,
+        "trending": false,
+        "featured": false,
+        "rating": 4.0,
+        "reviewCount": 61234,
+        "keyTakeaways": [
+            "The goal is not to retire but to have freedom now",
+            "Apply the 80/20 rule ruthlessly to work and tasks",
+            "Automate income streams to decouple time from money",
+            "Mini-retirements beat one long retirement",
+            "Selective ignorance beats information overload"
+        ],
+        "audioAvailable": false
+    }
+]
